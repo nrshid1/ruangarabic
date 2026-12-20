@@ -6,9 +6,7 @@ Proyek ini dibuat untuk Ujian Akhir Semester mata kuliah Pengantar Teknologi Mob
 
 ## Tautan prototipe
 
-https://NAMA-AKUN.github.io/NAMA-REPOSITORI/
-
-Ganti NAMA-AKUN dan NAMA-REPOSITORI dengan alamat GitHub Pages Anda.
+https://nrshid1.github.io/ruangarabic/
 
 ## Masalah belajar yang diselesaikan
 
